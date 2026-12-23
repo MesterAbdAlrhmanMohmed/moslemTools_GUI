@@ -1,7 +1,7 @@
 {
   "name": "moslem tools",
-  "version": 41.0,
-  "what is new": "الجديد للإصدار 41.0\nدعم عرض RtL في واجهة البرنامج\nإضافة قراء آية بآية، وسورة بسورة بأكثر من قراءة\nإتاحة رفع الأذان على هيئة رسالة\nإصلاح الكثير من الأخطاء المهمة في البرنامج",
-  "download": "https://github.com/MesterAbdAlrhmanMohmed/moslemTools_GUI/releases/download/moslem_tools_version_41.0/moslem_tools_version_41.0.exe",
+  "version": 42.0,
+  "what is new": "الجديد للإصدار 42.0\nتحديث إصلاحي\n\nالجديد للإصدار 41.0\nدعم عرض RtL في واجهة البرنامج\nإضافة قراء آية بآية، وسورة بسورة بأكثر من قراءة\nإتاحة رفع الأذان على هيئة رسالة\nإصلاح الكثير من الأخطاء المهمة في البرنامج",
+  "download": "https://github.com/MesterAbdAlrhmanMohmed/moslemTools_GUI/releases/download/moslem_tools_version_42.0/moslem_tools_version_42.0.exe",
   "is_beta": false
 }
